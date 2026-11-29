@@ -2,6 +2,8 @@
 langchain
 langchain-core
 langchain-community
+python -m pip install -U langchain-text-splitters
+python -m pip install -U langchain-experimental
 
 # OpenAI Integration
 langchain-openai
