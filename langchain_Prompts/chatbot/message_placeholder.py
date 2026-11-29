@@ -17,3 +17,4 @@ print(chat_history)
 prompt = chat_template.invoke({'chat_history':chat_history, 'query':'Where is my refund'})
 
 print(prompt)
+print(prompt)
